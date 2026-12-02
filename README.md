@@ -1,1 +1,0 @@
-# Vardhaman-Kitchen-World
